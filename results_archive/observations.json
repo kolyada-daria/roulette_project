@@ -1,0 +1,30 @@
+{
+  "n": 300000,
+  "mean": 8837.606666666667,
+  "median": 8400.0,
+  "variance": 57203086.815578274,
+  "std": 7563.272229371244,
+  "quartiles": [
+    3100.0,
+    8400.0,
+    11400.0
+  ],
+  "mean_duration": 172.29965333333334,
+  "checks": [
+    {
+      "file": "constant.npz",
+      "rows": 100000,
+      "checks_passed": true
+    },
+    {
+      "file": "martingale.npz",
+      "rows": 100000,
+      "checks_passed": true
+    },
+    {
+      "file": "reverse_martingale.npz",
+      "rows": 100000,
+      "checks_passed": true
+    }
+  ]
+}
